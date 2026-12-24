@@ -1,0 +1,8 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+data/*.csv
+data/*.parquet
+reports/*.zip
+reports/*.pt
